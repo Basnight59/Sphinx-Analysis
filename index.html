@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sphinx Analysis | Forensic Research & Historical Documentation</title>
-  <meta name="description" content="Sphinx Analysis is the research arm of SPHINX Global — housing the Digital Apartheid thesis, 400-year evidence chain, and forensic documentation on epistemic exclusion in AI systems." />
+  <title>Sphinx Global Analysis | Forensic Research & Historical Documentation</title>
+  <meta name="description" content="Sphinx Global Analysis is the research arm of SPHINX Global — housing the Digital Apartheid thesis, 400-year evidence chain, and forensic documentation on epistemic exclusion in AI systems." />
   <link rel="canonical" href="https://www.sphinxanalysis.com/" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#1A1208" />
@@ -13,24 +13,25 @@
 
   <!-- Social sharing previews -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Sphinx Analysis" />
-  <meta property="og:title" content="Sphinx Analysis | Forensic Research & Historical Documentation" />
+  <meta property="og:site_name" content="Sphinx Global Analysis" />
+  <meta property="og:title" content="Sphinx Global Analysis | Forensic Research & Historical Documentation" />
   <meta property="og:description" content="The research arm of SPHINX Global: the Digital Apartheid thesis, a 400-year evidence chain, and forensic documentation of epistemic exclusion in AI systems." />
   <meta property="og:url" content="https://www.sphinxanalysis.com/" />
   <meta property="og:image" content="https://www.sphinxanalysis.com/assets/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Sphinx Analysis logo" />
+  <meta property="og:image:alt" content="Sphinx Global Analysis logo" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.sphinxanalysis.com/assets/og-image.jpg" />
-  <meta name="twitter:title" content="Sphinx Analysis | Forensic Research & Historical Documentation" />
+  <meta name="twitter:title" content="Sphinx Global Analysis | Forensic Research & Historical Documentation" />
   <meta name="twitter:description" content="The research arm of SPHINX Global: the Digital Apartheid thesis, a 400-year evidence chain, and forensic documentation of epistemic exclusion in AI systems." />
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ResearchOrganization",
-    "name": "Sphinx Analysis",
+    "name": "Sphinx Global Analysis",
+    "alternateName": "Sphinx Analysis",
     "url": "https://www.sphinxanalysis.com/",
     "logo": "https://www.sphinxanalysis.com/assets/logo-800.jpg",
     "image": "https://www.sphinxanalysis.com/assets/og-image.jpg",
@@ -82,7 +83,7 @@
 
     /* NAV */
     nav { position: fixed; top: 0; width: 100%; z-index: 100; padding: 20px 60px; display: flex; align-items: center; justify-content: space-between; background: rgba(250,248,244,0.97); border-bottom: 1px solid rgba(184,136,42,0.2); }
-    .nav-logo { font-family: var(--font-display); font-size: 22px; font-weight: 600; color: var(--ink); letter-spacing: 0.06em; text-decoration: none; }
+    .nav-logo { font-family: var(--font-display); font-size: 22px; font-weight: 600; color: var(--ink); letter-spacing: 0.06em; text-decoration: none; white-space: nowrap; }
     .nav-logo em { font-style: italic; color: var(--gold); }
     .nav-links { display: flex; gap: 36px; list-style: none; }
     .nav-links a { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); text-decoration: none; transition: color 0.2s; }
@@ -290,9 +291,12 @@
       .research-card { padding: 52px 24px 32px; }
       .pub-item.featured { padding: 24px 20px; }
     }
-    @media (max-width: 380px) {
-      .nav-logo { font-size: 19px; }
+    @media (max-width: 480px) {
+      .nav-logo { font-size: 20px; letter-spacing: 0.03em; }
       .np-full { display: none; }
+    }
+    @media (max-width: 380px) {
+      .nav-logo { font-size: 18px; letter-spacing: 0.01em; }
       .nav-right { gap: 8px; }
       .nav-parent { padding: 7px 8px; letter-spacing: 0.06em; }
       .nav-toggle { width: 40px; height: 40px; }
@@ -300,12 +304,17 @@
       .nav-toggle span { top: 19px; }
       .nav-toggle span::before { left: 0; } .nav-toggle span::after { left: 0; }
     }
+    @media (max-width: 340px) {
+      nav { padding: 12px 14px; }
+      .nav-logo { font-size: 16px; letter-spacing: 0; }
+      .nav-right { gap: 6px; }
+    }
   </style>
 </head>
 <body>
 
 <nav id="site-nav">
-  <a href="#hero" class="nav-logo">Sphinx <em>Analysis</em></a>
+  <a href="#hero" class="nav-logo">Sphinx Global <em>Analysis</em></a>
   <ul class="nav-links" id="nav-links">
     <li><a href="#research">Research</a></li>
     <li><a href="#evidence">Evidence</a></li>
@@ -332,7 +341,7 @@
     </h1>
     <p class="hero-tagline anim d3">Forensic documentation of epistemic exclusion across 400+ years of American institutional history — and its continuation into artificial intelligence.</p>
     <p class="hero-desc anim d4">
-      Sphinx Analysis is the research and forensic documentation arm of SPHINX Global Enterprises Corp.
+      Sphinx Global Analysis is the research and forensic documentation arm of SPHINX Global Enterprises Corp.
       We build peer-review ready evidence chains tracing the structural mechanisms of exclusion —
       from Papal Bulls to LLM training data — grounded in primary sources, court records,
       constitutional text, and documented AI governance failures.
@@ -346,7 +355,7 @@
     <picture>
       <source type="image/webp" srcset="assets/logo-480.webp 480w, assets/logo-800.webp 800w, assets/logo-1024.webp 1024w" sizes="(min-width: 1101px) 30vw, 340px" />
       <img src="assets/logo-800.jpg" width="1024" height="1024" fetchpriority="high"
-           alt="Sphinx Analysis logo: a pyramid bearing the Eye of Horus, flanked by two golden sphinxes" />
+           alt="Sphinx Global Analysis logo: a pyramid bearing the Eye of Horus, flanked by two golden sphinxes" />
     </picture>
   </figure>
   </div>
@@ -359,7 +368,7 @@
       <div class="sec-tag">Research Programs</div>
       <h2 class="sec-title">Four<br><em>Active</em><br>Investigations</h2>
     </div>
-    <p class="sec-body">Sphinx Analysis operates four interconnected research programs, each producing documentary evidence in formats accessible to academic journals, legal proceedings, policy institutions, and grant applications. All research is conducted through the SPHINX Method™ multi-LLM orchestration protocol to neutralize single-source bias.</p>
+    <p class="sec-body">Sphinx Global Analysis operates four interconnected research programs, each producing documentary evidence in formats accessible to academic journals, legal proceedings, policy institutions, and grant applications. All research is conducted through the SPHINX Method™ multi-LLM orchestration protocol to neutralize single-source bias.</p>
   </div>
   <div class="research-grid">
     <div class="research-card">
@@ -580,7 +589,7 @@
       <div class="pub-num">DOC-001</div>
       <div>
         <h3 class="pub-title">Digital Apartheid: Epistemic Exclusion by Design in Large Language Models</h3>
-        <div class="pub-meta">Thesis · Sphinx Analysis Research Program 001</div>
+        <div class="pub-meta">Thesis · Sphinx Global Analysis Research Program 001</div>
         <div class="pub-desc">Core thesis documenting structural parallels between Berlin Conference governance architecture and LLM training, deployment, and educational AI policy. Primary sections: training data composition analysis, researcher demographics, annotation labor conditions, K-12 deployment without consent, and historical continuity framework.</div>
       </div>
       <span class="pub-badge badge-draft">DRAFT</span>
@@ -607,7 +616,7 @@
       <div class="pub-num">DOC-005</div>
       <div>
         <h3 class="pub-title">AI in K-12 Education: Market Analysis and Epistemic Risk Assessment</h3>
-        <div class="pub-meta">Policy Research · Sphinx Analysis</div>
+        <div class="pub-meta">Policy Research · Sphinx Global Analysis</div>
         <div class="pub-desc">Analysis of the $5.88B–$32.27B AI education market, dominant LLM deployment patterns, state policy landscape, and epistemic risk to marginalized student populations from unexamined cognitive infrastructure. Includes state contract analysis, CIPA compliance review, and deployment pattern documentation.</div>
       </div>
       <span class="pub-badge badge-forthcoming">FORTHCOMING</span>
@@ -718,7 +727,7 @@
 <!-- FOOTER -->
 <footer>
   <div>
-    <div class="footer-logo">Sphinx <em>Analysis</em></div>
+    <div class="footer-logo">Sphinx Global <em>Analysis</em></div>
     <div class="footer-tagline">The forensic research and historical documentation arm of SPHINX Global Enterprises Corp.</div>
     <div class="footer-legal">
       © 2025–2026 SPHINX Global Enterprises Corp.<br>
